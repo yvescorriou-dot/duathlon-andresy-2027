@@ -65,8 +65,7 @@ export function InscriptionsSection() {
             </div>
             <div className="flex flex-col gap-3">
               <a
-                href={mailto:${CONTACT_EMAIL}
-                subject=Inscriptions%20Duathlon%202027}
+            href={`mailto:${CONTACT_EMAIL}?subject=Inscriptions%20Duathlon%202027`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 rounded-md bg-primary px-5 py-3 font-semibold text-primary-foreground hover:bg-primary/90"
