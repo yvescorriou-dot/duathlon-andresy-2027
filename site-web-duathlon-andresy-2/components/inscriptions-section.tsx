@@ -1,4 +1,4 @@
-import { Mail } from 'lucide-react'
+import { Mail, ArrowRight } from 'lucide-react'
 import { SectionHeading } from '@/components/section-heading'
 
 const tiers = [
@@ -8,6 +8,7 @@ const tiers = [
 ]
 
 const CONTACT_EMAIL = 'andresytriathlon@outlook.fr'
+const INSCRIPTION_URL = 'https://triathlonandresy2026.adeorun.com/'
 
 export function InscriptionsSection() {
   return (
@@ -55,21 +56,29 @@ export function InscriptionsSection() {
 
           <aside className="flex flex-col justify-between gap-8 rounded-xl bg-accent p-6 text-accent-foreground md:p-8">
             <div>
-              <p className="text-sm font-bold uppercase tracking-widest">{'Ouverture des inscriptions'}</p>
-              <p className="mt-2 font-display text-4xl font-extrabold uppercase italic leading-none">{'Bientôt en ligne'}</p>
+           <p className="text-sm font-bold uppercase tracking-widest">{'Inscriptions 2027'}</p>
+<p className="mt-2 font-display text-4xl font-extrabold uppercase italic leading-none">{'C’est ouvert !'}</p>
               <p className="mt-4 leading-relaxed">
                 {"La plateforme d'inscription sera ouverte prochainement. Retrait des dossards sur le lieu de l'épreuve, à l'Espace Julien Green."}
               </p>
-            </div>
-            <a
-              href={`mailto:${CONTACT_EMAIL}?subject=Duathlon%20d'Andr%C3%A9sy%202027`}
-              className="inline-flex items-center justify-center gap-2 rounded-md bg-primary px-5 py-3 font-semibold text-primary-foreground hover:bg-primary/90"
-            >
-              <Mail className="size-4" aria-hidden="true" />
-              {'Nous contacter'}
-            </a>
-          </aside>
-        </div>
+         <div className="flex flex-col gap-3">
+  <a
+    href={INSCRIPTION_URL}
+    target="_blank"
+    rel="noopener noreferrer"
+    className="inline-flex items-center justify-center gap-2 rounded-md bg-primary px-5 py-3 font-semibold text-primary-foreground hover:bg-primary/90"
+  >
+    {'Je m’inscris sur ADEO Run'}
+    <ArrowRight className="size-4" aria-hidden="true" />
+  </a>
+  <a
+    href={`mailto:${CONTACT_EMAIL}?subject=Duathlon%20d'Andr%C3%A9sy%202027`}
+    className="inline-flex items-center justify-center gap-2 rounded-md bg-primary/10 px-5 py-3 font-semibold text-primary-foreground ring-1 ring-primary/40 hover:bg-primary/20"
+  >
+    <Mail className="size-4" aria-hidden="true" />
+    {'Nous contacter'}
+  </a>
+</div>
       </div>
     </section>
   )
