@@ -58,9 +58,9 @@ export function InscriptionsSection() {
           <aside className="flex flex-col justify-between gap-8 rounded-xl bg-accent p-6 text-accent-foreground md:p-8">
             <div>
               <p className="text-sm font-bold uppercase tracking-widest">{'Inscriptions 2027'}</p>
-              <p className="mt-2 font-display text-4xl font-extrabold uppercase italic leading-none">{'C’est ouvert !'}</p>
+       <p className="mt-2 font-display text-4xl font-extrabold uppercase italic leading-none">{'Très bientôt'}</p>
               <p className="mt-4 leading-relaxed">
-                {"Inscription en ligne sur la plateforme ADEO Run. Retrait des dossards sur le lieu de l'épreuve, à l'Espace Julien Green."}
+ {"Les inscriptions ouvrent très bientôt sur la plateforme ADEO Run. Retrait des dossards sur le lieu de l'épreuve, à l'Espace Julien Green."}
               </p>
             </div>
             <div className="flex flex-col gap-3">
@@ -70,7 +70,7 @@ export function InscriptionsSection() {
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 rounded-md bg-primary px-5 py-3 font-semibold text-primary-foreground hover:bg-primary/90"
               >
-                {'Je m’inscris sur ADEO Run'}
+               {'Être prévenu des ouvertures'}
                 <ArrowRight className="size-4" aria-hidden="true" />
               </a>
               <a
