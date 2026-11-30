@@ -8,6 +8,7 @@ const tiers = [
 ]
 
 const CONTACT_EMAIL = 'andresytriathlon@outlook.fr'
+// TODO : remplacer par la bonne URL ADEO dès que le support confirme
 const INSCRIPTION_URL = 'https://triathlonandresy2026.adeorun.com/'
 
 export function InscriptionsSection() {
@@ -56,29 +57,33 @@ export function InscriptionsSection() {
 
           <aside className="flex flex-col justify-between gap-8 rounded-xl bg-accent p-6 text-accent-foreground md:p-8">
             <div>
-           <p className="text-sm font-bold uppercase tracking-widest">{'Inscriptions 2027'}</p>
-<p className="mt-2 font-display text-4xl font-extrabold uppercase italic leading-none">{'C’est ouvert !'}</p>
+              <p className="text-sm font-bold uppercase tracking-widest">{'Inscriptions 2027'}</p>
+              <p className="mt-2 font-display text-4xl font-extrabold uppercase italic leading-none">{'C’est ouvert !'}</p>
               <p className="mt-4 leading-relaxed">
-                {"La plateforme d'inscription sera ouverte prochainement. Retrait des dossards sur le lieu de l'épreuve, à l'Espace Julien Green."}
+                {"Inscription en ligne sur la plateforme ADEO Run. Retrait des dossards sur le lieu de l'épreuve, à l'Espace Julien Green."}
               </p>
-         <div className="flex flex-col gap-3">
-  <a
-    href={INSCRIPTION_URL}
-    target="_blank"
-    rel="noopener noreferrer"
-    className="inline-flex items-center justify-center gap-2 rounded-md bg-primary px-5 py-3 font-semibold text-primary-foreground hover:bg-primary/90"
-  >
-    {'Je m’inscris sur ADEO Run'}
-    <ArrowRight className="size-4" aria-hidden="true" />
-  </a>
-  <a
-    href={`mailto:${CONTACT_EMAIL}?subject=Duathlon%20d'Andr%C3%A9sy%202027`}
-    className="inline-flex items-center justify-center gap-2 rounded-md bg-primary/10 px-5 py-3 font-semibold text-primary-foreground ring-1 ring-primary/40 hover:bg-primary/20"
-  >
-    <Mail className="size-4" aria-hidden="true" />
-    {'Nous contacter'}
-  </a>
-</div>
+            </div>
+            <div className="flex flex-col gap-3">
+              <a
+                href={mailto:${CONTACT_EMAIL}
+                subject=Inscriptions%20Duathlon%202027}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 rounded-md bg-primary px-5 py-3 font-semibold text-primary-foreground hover:bg-primary/90"
+              >
+                {'Je m’inscris sur ADEO Run'}
+                <ArrowRight className="size-4" aria-hidden="true" />
+              </a>
+              <a
+                href={`mailto:${CONTACT_EMAIL}?subject=Duathlon%20d'Andr%C3%A9sy%202027`}
+                className="inline-flex items-center justify-center gap-2 rounded-md bg-primary/10 px-5 py-3 font-semibold text-primary-foreground ring-1 ring-primary/40 hover:bg-primary/20"
+              >
+                <Mail className="size-4" aria-hidden="true" />
+                {'Nous contacter'}
+              </a>
+            </div>
+          </aside>
+        </div>
       </div>
     </section>
   )
