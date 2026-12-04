@@ -9,7 +9,7 @@ const tiers = [
 
 const CONTACT_EMAIL = 'andresytriathlon@outlook.fr'
 // TODO : remplacer par la bonne URL ADEO dès que le support confirme
-const INSCRIPTION_URL = 'https://triathlonandresy2026.adeorun.com/'
+const INSCRIPTION_URL = 'https://duathlon-andresy.adeorun.com/'
 
 export function InscriptionsSection() {
   return (
