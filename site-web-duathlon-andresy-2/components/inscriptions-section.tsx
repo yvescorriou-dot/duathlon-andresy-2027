@@ -69,7 +69,7 @@ export function InscriptionsSection() {
     rel="noopener noreferrer"
     className="inline-flex items-center justify-center gap-2 rounded-md bg-primary px-5 py-3 font-semibold text-primary-foreground hover:bg-primary/90"
   >
-    {'Je m’inscris sur ADEO Run'}
+    {'Je m’inscris'}
     <ArrowRight className="size-4" aria-hidden="true" />
   </a>
   <a
